@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/
+avito_real_data/
+.venv/

@@ -1,0 +1,146 @@
+{
+  "dataset": "Avito Context Ad Clicks (rel-avito, 2015-04-25 to 2015-05-20)",
+  "dq_summary": {
+    "raw_events_total": 9336825,
+    "raw_search_events": 2579289,
+    "raw_visit_events": 6454562,
+    "raw_phone_request_events": 302974,
+    "clean_events_total": 9037139,
+    "filtered_events_total": 299686,
+    "filtered_events_pct": 3.21,
+    "null_user_id_events": 32713,
+    "bot_ip_events": 204481,
+    "client_bounce_duplicates_lt_3s": 62492,
+    "unique_clean_users": 98031,
+    "ads_total": 5960558,
+    "ads_valid_price_gt_0": 5497033,
+    "ads_zero_or_null_price": 463525
+  },
+  "funnel_steps": [
+    {
+      "step": "1. Поисковая сессия (SearchInfo)",
+      "users": 98031,
+      "step_cr_pct": 100.0,
+      "dropoff_pct": 0.0,
+      "cumulative_cr_pct": 100.0
+    },
+    {
+      "step": "2. Просмотр карточки после поиска (VisitStream >= 1)",
+      "users": 62094,
+      "step_cr_pct": 63.34,
+      "dropoff_pct": 36.66,
+      "cumulative_cr_pct": 63.34
+    },
+    {
+      "step": "3. Запрос телефона после просмотра (PhoneRequestsStream)",
+      "users": 29437,
+      "step_cr_pct": 47.41,
+      "dropoff_pct": 52.59,
+      "cumulative_cr_pct": 30.03
+    }
+  ],
+  "overall_cr_pct": 30.03,
+  "engagement": {
+    "deep_viewers_ge_5": 48736,
+    "deep_viewers_share_of_viewers_pct": 78.49,
+    "fast_converters_lt_5_views": 1574,
+    "fast_converters_share_of_contacts_pct": 5.35,
+    "avg_dau": 15641.8,
+    "median_dau": 15342.0,
+    "active_users_26d": 98031,
+    "dau_mau_stickiness_pct": 15.96
+  },
+  "retention_mature_cohort": {
+    "mature_cutoff_date": "2015-05-06",
+    "mature_users": 45189,
+    "D1_pct": 39.97,
+    "D3_pct": 31.59,
+    "D7_pct": 30.51,
+    "D14_pct": 27.14
+  },
+  "auth_summary_mature": {
+    "authorized_initial": {
+      "users": 15452,
+      "mature_users": 11168,
+      "contact_users": 7523,
+      "overall_cr_pct": 48.69,
+      "retention_d1_mature_pct": 50.36,
+      "retention_d3_mature_pct": 41.54,
+      "retention_d7_mature_pct": 37.55,
+      "retention_d14_mature_pct": 32.89
+    },
+    "guest_initial": {
+      "users": 82579,
+      "mature_users": 34021,
+      "contact_users": 21914,
+      "overall_cr_pct": 26.54,
+      "retention_d1_mature_pct": 36.56,
+      "retention_d3_mature_pct": 28.33,
+      "retention_d7_mature_pct": 28.19,
+      "retention_d14_mature_pct": 25.26
+    }
+  },
+  "overall_marketplace_metrics": {
+    "avg_contacted_ad_price_rub": 49521.18,
+    "median_contacted_ad_price_rub": 7000.0,
+    "search_stream_impressions_total": 9254702,
+    "regular_ads_impressions": 3811571,
+    "highlighted_vip_impressions": 949764,
+    "context_ads_impressions": 4493367,
+    "context_ads_ctr_pct": 0.6
+  },
+  "segments": [
+    {
+      "segment": "Гости | Основная ОС",
+      "users": 45816,
+      "mature_users": 19138,
+      "contact_users": 12570,
+      "overall_cr_pct": 27.44,
+      "retention_d1_mature_pct": 35.88,
+      "retention_d7_mature_pct": 28.02,
+      "retention_d14_mature_pct": 25.3,
+      "avg_views_per_user": 44.9,
+      "avg_contacts_per_user": 1.88,
+      "avg_contacted_ad_price_rub": 41721.72
+    },
+    {
+      "segment": "Гости | Мобильные и др. ОС",
+      "users": 36763,
+      "mature_users": 14883,
+      "contact_users": 9344,
+      "overall_cr_pct": 25.42,
+      "retention_d1_mature_pct": 37.43,
+      "retention_d7_mature_pct": 28.41,
+      "retention_d14_mature_pct": 25.2,
+      "avg_views_per_user": 39.3,
+      "avg_contacts_per_user": 1.7,
+      "avg_contacted_ad_price_rub": 41452.82
+    },
+    {
+      "segment": "Авторизованные | Основная ОС",
+      "users": 9080,
+      "mature_users": 6550,
+      "contact_users": 4499,
+      "overall_cr_pct": 49.55,
+      "retention_d1_mature_pct": 50.89,
+      "retention_d7_mature_pct": 37.3,
+      "retention_d14_mature_pct": 32.43,
+      "avg_views_per_user": 107.4,
+      "avg_contacts_per_user": 5.31,
+      "avg_contacted_ad_price_rub": 48675.48
+    },
+    {
+      "segment": "Авторизованные | Мобильные и др. ОС",
+      "users": 6372,
+      "mature_users": 4618,
+      "contact_users": 3024,
+      "overall_cr_pct": 47.46,
+      "retention_d1_mature_pct": 49.61,
+      "retention_d7_mature_pct": 37.92,
+      "retention_d14_mature_pct": 33.54,
+      "avg_views_per_user": 97.3,
+      "avg_contacts_per_user": 4.58,
+      "avg_contacted_ad_price_rub": 45006.49
+    }
+  ]
+}
